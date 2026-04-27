@@ -1,0 +1,132 @@
+/* ── Google Fonts ─────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Reset & Base ─────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8f9fa;
+  color: #1a1a2e;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #a1a1a1; }
+
+/* ── Links ────────────────────────────────────────────────── */
+a { text-decoration: none; color: inherit; }
+
+/* ── Animations ───────────────────────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+/* ── Card Hover ───────────────────────────────────────────── */
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.12) !important;
+}
+
+/* ── Button base ──────────────────────────────────────────── */
+button { font-family: 'Inter', sans-serif; }
+
+/* ── Navbar responsive ─────────────────────────────────────── */
+@media (min-width: 768px) {
+  .nav-hamburger { display: none !important; }
+  .nav-links {
+    display: flex !important;
+    flex-direction: row !important;
+    position: static !important;
+    padding: 0 !important;
+    border-top: none !important;
+    gap: 0.25rem !important;
+    align-items: center !important;
+  }
+}
+
+
+
+@media (max-width: 767px) {
+  .nav-hamburger { display: flex !important; }
+  .nav-links-desktop { display: none !important; }
+}
+
+
+
+
+/* ── Properties responsive ─────────────────────────────────── */
+@media (max-width: 767px) {
+  .filter-bar {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+  }
+  .filter-field {
+    width: 100% !important;
+    min-width: unset !important;
+  }
+  .properties-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .properties-header {
+    padding: 2rem 1rem !important;
+  }
+  .properties-header h1 {
+    font-size: 1.6rem !important;
+  }
+}
+
+/* ── Login/Register responsive ──────────────────────────────── */
+@media (max-width: 767px) {
+  .auth-left { display: none !important; }
+  .auth-page { flex-direction: column !important; }
+  .auth-right {
+    padding: 1.5rem 1rem !important;
+    min-height: 100vh !important;
+  }
+}
+
+/* ── Property Details responsive ────────────────────────────── */
+@media (max-width: 767px) {
+  .details-content {
+    grid-template-columns: 1fr !important;
+  }
+  .details-main-img {
+    height: 250px !important;
+  }
+}
+
+/* ── Add Property responsive ────────────────────────────────── */
+@media (max-width: 767px) {
+  .add-property-row {
+    flex-direction: column !important;
+  }
+}
+
+/* ── Dashboard responsive ───────────────────────────────────── */
+@media (max-width: 767px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .booking-card {
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+}
